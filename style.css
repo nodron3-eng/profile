@@ -1,0 +1,104 @@
+body {
+  font-family: "Roboto Condensed";
+  color: #585858;
+  background-color:#d1f6cb;
+  font-size: 22px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+h1, h2 {
+  font-family: "Doto";
+  font-weight: 800;
+  color: #930BD1;
+}
+
+h1 {
+  font-size: 42px;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  font-weight: 600;
+  color: darkslateblue;
+}
+
+a:visited {
+  color: #556BB5;
+}
+
+.button {
+  background-color: #EE800B;
+  padding: 12px;
+  margin: 6px 12px;
+  color: white !important;
+  border-radius: 5px;
+  display: inline-block;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+img {
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 100% 0;
+  max-width: 180px;
+  max-height: 180px;
+}
+
+.container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2px;
+}
+
+.card {
+  background-color: #F7F4EE;
+  max-width: 600px;
+  border-radius: 12px;
+  box-shadow: rgba(64, 69, 73, 0.2) 0px 8px 24px;
+  text-align: center;
+  margin: 20px auto;
+  padding: 18px 42px;
+}
+
+#social-networks li {
+  display: inline;
+  color: #556BB5;
+  font-size: 38px;
+}
+
+ul {
+  margin-left: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a:hover {
+  color: #985003;
+}
+
+@media (max-width: 960px) {
+  .container {
+    max-width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    max-width: 90%;
+  }
+}
+
+@media (max-width: 640px) {
+  .container {
+    max-width: 100%;
+  }
+  .card {
+    max-width: 80%;
+  }
+}
